@@ -15,5 +15,5 @@
 * Verificar que estén seleccionadas las mismas opciones que la imagen.
 ![image](https://user-images.githubusercontent.com/70674603/212429282-c0496bd3-2534-4373-8993-a43056258467.png)
 
-* Luego de hacer clic en el boton crear, se deberá mostar la siguiente interfaz confirmando la creacion satisfactoria del proyecto.
+* Luego de hacer clic en el botón crear, se deberá mostrar la siguiente interfaz confirmando la creación satisfactoria del proyecto.
 ![image](https://user-images.githubusercontent.com/70674603/212429550-2a45cab5-7c36-41c9-9201-c802a72baf11.png)
