@@ -13,4 +13,6 @@
 ![Captura de pantalla 2023-01-13 143827](https://user-images.githubusercontent.com/70674603/212405372-590c1a54-961b-471f-ab51-a24e14bb827a.png)
 
 ### Códigos de estado.
+![image](https://user-images.githubusercontent.com/70674603/212410062-bd21916e-6282-4363-9492-c71c4bde6465.png)
+
 * https://developer.mozilla.org/es/docs/Web/HTTP/Status
