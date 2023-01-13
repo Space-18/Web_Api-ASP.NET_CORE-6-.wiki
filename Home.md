@@ -1,5 +1,6 @@
 # Web Api con ASP.NET CORE 6
-## Métodos HTTP
+## Sobre Web API
+### Métodos HTTP
 * GET - Pide datos al servidor.
 * POST - Envia datos al servidor.
 * PUT - Envia datos al servidor para actualizar los anteriores.
