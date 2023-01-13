@@ -8,3 +8,12 @@
 
 * Escribir "Api" en el buscador y seleccionar la que diga "ASP.NET Core Web API", teniendo en cuenta que el lenguaje a usar es C#.
 ![image](https://user-images.githubusercontent.com/70674603/212428244-e3f3c722-ef39-4472-8550-728d848ac86c.png)
+
+* Escribir el nombre del proyecto.
+![image](https://user-images.githubusercontent.com/70674603/212429144-a9ed7ae1-f898-45af-841f-225b9e8e1b91.png)
+
+* Verificar que estén seleccionadas las mismas opciones que la imagen.
+![image](https://user-images.githubusercontent.com/70674603/212429282-c0496bd3-2534-4373-8993-a43056258467.png)
+
+* Luego de hacer clic en el boton crear, se deberá mostar la siguiente interfaz confirmando la creacion satisfactoria del proyecto.
+![image](https://user-images.githubusercontent.com/70674603/212429550-2a45cab5-7c36-41c9-9201-c802a72baf11.png)
