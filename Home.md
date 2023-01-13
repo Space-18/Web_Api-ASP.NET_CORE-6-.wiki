@@ -10,4 +10,5 @@
 * GET - /api/autor - HTTP/1.1
 * POST - /api/autor/save - HTTP/1.1
 
-![image](https://user-images.githubusercontent.com/70674603/212404428-e0f0b1f7-d115-4b50-bcaf-3f249a7b7e65.png)
+![Captura de pantalla 2023-01-13 143827](https://user-images.githubusercontent.com/70674603/212405372-590c1a54-961b-471f-ab51-a24e14bb827a.png)
+
