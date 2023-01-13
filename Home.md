@@ -1,7 +1,6 @@
 # Web Api con ASP.NET CORE 6
 ## Métodos HTTP
-* -GET
-* -POST
-* -PUT
-* -PATH
-* -DELETE
+* GET - Pide datos al servidor.
+* POST - Envia datos al servidor.
+* PUT - Envia datos al servidor para actualizar los anteriores.
+* DELETE - Envia un dato al servidor para eliminarlo.
