@@ -5,3 +5,5 @@
 * POST - Envia datos al servidor.
 * PUT - Envia datos al servidor para actualizar los anteriores.
 * DELETE - Envia un dato al servidor para eliminarlo.
+### Estructura de una petición
+* Método HTTP - URI - Protocolo HTTP
