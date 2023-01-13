@@ -7,3 +7,5 @@
 * DELETE - Envia un dato al servidor para eliminarlo.
 ### Estructura de una petición
 * Método HTTP - URI - Protocolo HTTP
+* GET - /api/autor - HTTP/1.1
+* POST - /api/autor/save - HTTP/1.1
