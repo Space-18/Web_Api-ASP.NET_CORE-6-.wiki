@@ -29,5 +29,5 @@
 * En la clase "Program.cs" eliminar los comentarios y modificar como en la imagen.
 ![image](https://user-images.githubusercontent.com/70674603/212494852-b5ffdf82-eb59-477f-a8e8-cdde36dd3b85.png)
 
-* 
+* Correr la aplicación y verificar su funcionamiento.
 
