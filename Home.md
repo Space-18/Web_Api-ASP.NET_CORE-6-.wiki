@@ -21,3 +21,4 @@
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/Creando-primer-proyecto-Web-Api.)
 * [Ejecutando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/Ejecutando-primer-proyecto.)
 * [Usando el Debugger](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/Uso-del-debugger.)
+* [Clase Startup.cs](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/4.-Configurando-la-clase-Startup.)
