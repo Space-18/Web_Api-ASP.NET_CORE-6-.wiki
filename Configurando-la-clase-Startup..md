@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/70674603/212494005-dd8dd61e-60b4-4bb2-b763-efe075589cd5.png)
 
 * A continuación escribir "ctor" y presionar la tecla tab dos veces, luego copiar el código de la imagen.
-![image](https://user-images.githubusercontent.com/70674603/212494138-21997740-39a2-4d82-b889-deef92ce99a8.png)
+![image](https://user-images.githubusercontent.com/70674603/212494960-22dc172a-2338-4d7d-9599-62f0c95ddc03.png)
 
 * En la clase "Program.cs" seleccionar desde la línea 5 a la 8 y cortar.
 ![image](https://user-images.githubusercontent.com/70674603/212494302-a93c366e-d75f-4a6e-a51d-453ae19a2dc9.png)
