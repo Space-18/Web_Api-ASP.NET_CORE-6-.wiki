@@ -20,4 +20,4 @@
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/Creando-primer-proyecto-Web-Api.)
 * [Ejecutando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/Ejecutando-primer-proyecto.)
-* [](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/Uso-del-debugger.)
+* [Usando el Debugger](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/Uso-del-debugger.)
