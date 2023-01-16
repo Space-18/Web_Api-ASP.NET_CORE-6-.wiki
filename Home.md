@@ -23,5 +23,5 @@
 * [Usando el Debugger](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/3.-Uso-del-debugger.)
 * [Clase Startup.cs](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/4.-Configurando-la-clase-Startup.)
 * [Base de datos](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/5.-Creando-base-de-datos-(SQL-Server).)
-* [Métodos Get y Post]()
+* [Métodos Get y Post](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/6.-Get-y-Post.)
 * [Métodos Put y Delete](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/7.-Put-y-Delete.)
