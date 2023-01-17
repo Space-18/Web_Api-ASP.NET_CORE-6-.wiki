@@ -25,3 +25,4 @@
 * [Base de datos](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/5.-Creando-base-de-datos-(SQL-Server).)
 * [Métodos Get y Post](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/6.-Get-y-Post.)
 * [Métodos Put y Delete](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/7.-Put-y-Delete.)
+* [Relacion entre entidades](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/8.-Relaci%C3%B3n-entre-entidades.)
