@@ -17,6 +17,9 @@
 
 * https://developer.mozilla.org/es/docs/Web/HTTP/Status
 
+### Controladores y Acciones
+![image](https://user-images.githubusercontent.com/70674603/212999646-52c0369a-b616-4f87-b090-c7d389255470.png)
+
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/1.-Creando-primer-proyecto-Web-Api.)
 * [Ejecutando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/2.-Ejecutando-primer-proyecto.)
