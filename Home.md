@@ -29,6 +29,8 @@
 ### Programación Asíncrona.
 ![image](https://user-images.githubusercontent.com/70674603/213058583-528fe706-6d4b-4bfd-b18f-042b4480d23b.png)
 
+![image](https://user-images.githubusercontent.com/70674603/213058940-30a4610d-2314-4b44-8fc8-69cf55b7b3b7.png)
+
 > [Programación asíncrona.](https://buom.store/programacion-asincrona-conceptos-y-cuando-usar/)
 
 
