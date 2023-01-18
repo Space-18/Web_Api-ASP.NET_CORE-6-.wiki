@@ -27,6 +27,8 @@
 * IAciontResult.
 
 ### Programación Asíncrona.
+![image](https://user-images.githubusercontent.com/70674603/213058583-528fe706-6d4b-4bfd-b18f-042b4480d23b.png)
+
 > [Programación asíncrona.](https://buom.store/programacion-asincrona-conceptos-y-cuando-usar/)
 
 
