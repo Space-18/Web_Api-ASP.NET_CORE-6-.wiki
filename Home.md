@@ -17,15 +17,17 @@
 
 * https://developer.mozilla.org/es/docs/Web/HTTP/Status
 
-### Controladores y Acciones
+### Controladores y Acciones.
 ![image](https://user-images.githubusercontent.com/70674603/212999646-52c0369a-b616-4f87-b090-c7d389255470.png)
 > Los Endpoints no deben tener la misma ruta y a la vez ser del mismo tipo.
 
-### Tipos de Dato de Retorno
+### Tipos de Dato de Retorno.
 * Específico.
 * ActionResult.
 * IAciontResult.
-> [link](https://buom.store/programacion-asincrona-conceptos-y-cuando-usar/)
+
+### Programación Asíncrona.
+> [Programación asíncrona.](https://buom.store/programacion-asincrona-conceptos-y-cuando-usar/)
 
 
 ## Primer Proyecto
