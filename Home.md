@@ -31,6 +31,8 @@
 
 ![image](https://user-images.githubusercontent.com/70674603/213058940-30a4610d-2314-4b44-8fc8-69cf55b7b3b7.png)
 
+![image](https://user-images.githubusercontent.com/70674603/213059363-9fdbe1aa-4e14-4605-bffb-eb914f3627ee.png)
+
 > [Programación asíncrona.](https://buom.store/programacion-asincrona-conceptos-y-cuando-usar/)
 
 
