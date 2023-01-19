@@ -35,6 +35,9 @@
 
 > [Programación asíncrona.](https://buom.store/programacion-asincrona-conceptos-y-cuando-usar/)
 
+### Model Binding
+* Mapeo de datos. Por ejemplo `{id:int}/{param2?}` con `int id, string param2`, tal y como se muestra en el siguiente método
+![image](https://user-images.githubusercontent.com/70674603/213495014-b5cd66e0-3f16-4afd-980d-1d210a8bec34.png)
 
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/1.-Creando-primer-proyecto-Web-Api.)
