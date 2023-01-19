@@ -50,8 +50,9 @@
 
 * [FromHeader] : Indica que el parámetro se recibe desde la cabecera de la petición.
   
-  ![image](https://user-images.githubusercontent.com/70674603/213499186-0dbf88a5-a582-4c13-a50e-8da87c97c3e1.png)
+  ![image](https://user-images.githubusercontent.com/70674603/213503704-5bff406d-da90-44db-b714-ad84085e1753.png)
   
+  ![image](https://user-images.githubusercontent.com/70674603/213503373-50b482ea-0576-4105-a960-60ef5da95deb.png)
 
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/1.-Creando-primer-proyecto-Web-Api.)
