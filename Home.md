@@ -40,6 +40,9 @@
 
   ![image](https://user-images.githubusercontent.com/70674603/213495014-b5cd66e0-3f16-4afd-980d-1d210a8bec34.png)
 
+> [FromRoute] : Indica que el parámetro se recibe desde la ruta en la url de la petición.
+> [FromBody] : Indica que el parámetro se recibe desde el cuerpo de la petición.
+
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/1.-Creando-primer-proyecto-Web-Api.)
 * [Ejecutando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/2.-Ejecutando-primer-proyecto.)
