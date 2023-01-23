@@ -60,6 +60,8 @@
 * Singleton, usa la misma instancia, aunque el contexto http sea distinto.
 > Diferencias, [link](https://www.c-sharpcorner.com/article/differences-between-scoped-transient-and-singleton-service/)
 
+> Cuando usar, [link](https://blog.almarag.com/scoped-vs-singleton-vs-transient-cual-usar/)
+
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/1.-Creando-primer-proyecto-Web-Api.)
 * [Ejecutando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/2.-Ejecutando-primer-proyecto.)
