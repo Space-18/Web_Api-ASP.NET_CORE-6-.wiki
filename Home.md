@@ -54,6 +54,10 @@
   
   ![image](https://user-images.githubusercontent.com/70674603/213503373-50b482ea-0576-4105-a960-60ef5da95deb.png)
 
+### Tiempo de vida de los servicios.
+*
+> Diferencias, [link](https://www.c-sharpcorner.com/article/differences-between-scoped-transient-and-singleton-service/)
+
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/1.-Creando-primer-proyecto-Web-Api.)
 * [Ejecutando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/2.-Ejecutando-primer-proyecto.)
