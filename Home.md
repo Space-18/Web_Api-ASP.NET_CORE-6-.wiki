@@ -62,6 +62,10 @@
 
 > Cuando usar, [link](https://blog.almarag.com/scoped-vs-singleton-vs-transient-cual-usar/)
 
+### Logger
+* Existen tipos de mensajes en log, los siguientes están ordenador de mayor a menor severidad.
+![image](https://user-images.githubusercontent.com/70674603/214093983-ca889af6-4d5f-45e0-a908-c4fdde79702b.png)
+
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/1.-Creando-primer-proyecto-Web-Api.)
 * [Ejecutando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/2.-Ejecutando-primer-proyecto.)
