@@ -55,9 +55,9 @@
   ![image](https://user-images.githubusercontent.com/70674603/213503373-50b482ea-0576-4105-a960-60ef5da95deb.png)
 
 ### Tiempo de vida de los servicios.
-* Transient
-* Scoped
-* Singleton
+* Transient, crea una nueva instancia de la clase.
+* Scoped, usa la misma instancia en el mismo contexto http.
+* Singleton, usa la misma instancia, aunque el contexto http sea distinto.
 > Diferencias, [link](https://www.c-sharpcorner.com/article/differences-between-scoped-transient-and-singleton-service/)
 
 ## Primer Proyecto
