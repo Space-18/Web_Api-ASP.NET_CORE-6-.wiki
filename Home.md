@@ -66,6 +66,18 @@
 * Existen tipos de mensajes en log, los siguientes están ordenador de mayor a menor severidad.
 ![image](https://user-images.githubusercontent.com/70674603/214093983-ca889af6-4d5f-45e0-a908-c4fdde79702b.png)
 
+* La configuración sobre estos mensajes se realiza en el archivo "appsettings.Development.json".
+![image](https://user-images.githubusercontent.com/70674603/214095037-60fdde5b-bd54-4f20-80ab-3a4531c84605.png)
+
+* Logger en middleware personalizado, clase "Startup.cs".
+![image](https://user-images.githubusercontent.com/70674603/214103965-a6a21b91-cbf1-4e46-860f-2fbfa0928fc8.png)
+
+* Clase "Program.cs".
+![image](https://user-images.githubusercontent.com/70674603/214103789-8372dba8-7912-4b7f-a246-2c2680483c14.png)
+
+* En el archivo "appsettings.Development.json" agregar el siguiente código `"WebAPI": "Information",`.
+![image](https://user-images.githubusercontent.com/70674603/214104249-c54429f8-86a3-41e8-94c5-4c4c2a12a5e5.png)
+
 ## Primer Proyecto
 * [Creando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/1.-Creando-primer-proyecto-Web-Api.)
 * [Ejecutando Web API](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/2.-Ejecutando-primer-proyecto.)
