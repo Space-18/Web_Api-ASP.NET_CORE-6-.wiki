@@ -89,4 +89,4 @@
 * [Relacion entre entidades](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/008.-Relaci%C3%B3n-entre-entidades.)
 * [Validaciones](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/009.-Validaciones.)
 * [Filtros](https://github.com/Space-18/Web_Api-ASP.NET_CORE-6-/wiki/010.-Filtros)
-* [AutoMapper]()
+* [AutoMapper y DTO]()
